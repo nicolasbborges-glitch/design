@@ -1,0 +1,89 @@
+/* CORES DA IMAGEM */
+:root {
+    --rosa-claro: #C99C9E;
+    --vinho: #851B1B;
+    --cinza-claro: #E9E9E9;
+    --branco: #FFFFFF;
+    --preto: #000000;
+}
+
+/* ESTILIZAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: var(--rosa-claro);
+    padding: 50px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 50px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--preto);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* BANNER */
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--cinza-claro);
+    padding: 50px;
+}
+
+.banner .texto {
+    max-width: 50%;
+}
+
+.banner h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.banner button {
+    background-color: var(--vinho);
+    color: var(--branco);
+    border: none;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.banner .imagem img {
+    max-width: 300px;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: var(--preto);
+    color: var(--branco);
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 50px 0;
+    font-weight: bold;
+    font-size: 14px;
+}
